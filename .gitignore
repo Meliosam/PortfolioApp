@@ -1,0 +1,14 @@
+# Backend .gitignore
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+*.swp
+*.pyc
+*.pyo
+*.pyd
+.env
+appsettings.Development.json
